@@ -27,7 +27,7 @@ Just a view to add/organize all possible contacts of a person, only editable her
 only accessible in-app, not encrypted, e.g. a chat of children to prepare a birthday present for their mom.
 
 ### Group (family) organizer
-A list of group's (family) tasks attributed to a single or multiple members, with timestamps of origination and projected/actual execution,
+A list of group's (family) tasks assigned to a single or multiple members, with timestamps of origination and projected/actual execution,
 in a calendar or plain list view. Can be set as secret (default), so only the persons originating and receiving it can see one. Public
 (to the group) tasks can then be observed in the aforementioned TV screensaver. )
 
