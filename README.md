@@ -23,18 +23,20 @@ Main view for initiating actions on each group's member. Presented as a tree lis
 of tasks visible on the lower level. More than one group can be established, visible only to its members.
 
 ### Contacts and chat
-Just a view to add/organize all possible contacts of a person, only editable here, view-only in other components thereafter. Chat is quite simplified, only accessible in-app,
-not encrypted, e.g. a chat of children to prepare a birthday present for their mom.
+Just a view to add/organize all possible contacts of a person, only editable here, view-only in other components thereafter. Chat is quite simplified,
+only accessible in-app, not encrypted, e.g. a chat of children to prepare a birthday present for their mom.
 
 ### Group (family) organizer
-A list of group's (family) tasks attributed to a single or multiple members, with timestamps of origination and projected/actual execution, in a calendar view.
-Can be set as secret, so only the persons originating and receiving it can see one.
+A list of group's (family) tasks attributed to a single or multiple members, with timestamps of origination and projected/actual execution,
+in a calendar or plain list view. Can be set as secret (default), so only the persons originating and receiving it can see one. Public
+(to the group) tasks can then be observed in the aforementioned TV screensaver. )
 
 Mainly shopping lists, so a cost is attributed to each task. Although can be used for punishment tasks as well. )
 
 ### Media center
 Basically a hierarchy tree of the links to files stored on the local/remote server(BE), with ability to create new levels of hierarchy and uploading the files.
-All type of files can be viewed by an external component (except photos), and are just cached on the local device for some period of time and/or disk usage extent.
+All type of files can be viewed by an external component (except photos, which are to be viewed inline), and are just cached on the local device for
+some period of time and/or disk usage extent.
 
 ### Group (shared) budget
 A list of incomes/spenditures for each group member, can be linked to a shopping list, and also a manual entry is allowed, with custom category.
