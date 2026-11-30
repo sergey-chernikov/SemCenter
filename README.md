@@ -44,3 +44,7 @@ Same richmd addition: this can be a local wiki for sensitive data not accessible
 ### Group (shared) budget
 A list of incomes/spenditures for each group member, can be linked to a shopping list, and also a manual entry is allowed, with custom category.
 Basically for graphing/filtering/accounting functionality of the group/family.
+
+### Passwords/keys
+Pieces of secret data that need to be shared among the group, or personal members passwords (KeePass replacement).
+Envelope encryption is used to store (similar to PGP).
